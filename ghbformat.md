@@ -24,7 +24,7 @@ Any text between the /* and */ symbols will also be treated as a comment and str
 
 The author and title lines are optional, but they must each be on their own line, and prefaced by **author:** and **title:** respectively
 
-    For example:
+For example:
 
     title:Kicking Over Sandcastles
     author:HCF_Kids
@@ -36,7 +36,7 @@ Only the first instance of each title and author will be accepted. Subsequent li
 ## Line Breaks, Page Breaks, and Whitespace ##
 Line breaks are indicated by a pair of hashes (##) which can be repeated as many times as the user wants. The can be separated by a space but don't have to be. Any whitespace preceding a pair of hashes will be removed.
 
-Examples:
+Example:
 
 `This will be ## rendered as ## three lines`
 
