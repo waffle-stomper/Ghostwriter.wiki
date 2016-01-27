@@ -22,7 +22,7 @@ Any text between the /* and */ symbols will also be treated as a comment and str
 
 **Note: setting the book author in Minecraft to something other than your own username seems to have been disabled. The author line has been left to preserve backwards-compatibility, but has no effect when signing a book.**
 
-The Author and title lines are optional, but they must each be on their own line, and prefaced by **author:** and **title:** respectively
+The author and title lines are optional, but they must each be on their own line, and prefaced by **author:** and **title:** respectively
 
     For example:
 
