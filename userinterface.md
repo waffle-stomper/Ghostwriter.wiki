@@ -1,0 +1,20 @@
+#User Interface#
+
+    This page was last updated on 2016-02-07 for Ghostwriter 1.8.0-1.7.3
+
+----
+
+##Saving and Loading (importing from and exporting to file)##
+
+###Save Book###
+Saves a copy of the book to your mods/Ghostwriter/SavedBooks directory.
+
+###Load Book###
+Displays a file selection GUI for you to select and load a book from a file. Once the book is loaded, you'll need to press the 'Paste Book' button to put the loaded text into your open book.
+
+##AutoReload Book##
+Functions the same as Load Book, except that the book text is automatically pasted in, and the source file is watched for changes. As soon as the file changes, the updated text will be pasted into the open book in Minecraft. This means you can edit a book in a text editor like Notepad++ and instantly see how your changes affect the book in Minecraft just by hitting save in your text editor.
+
+----
+
+##Add signature pages##
