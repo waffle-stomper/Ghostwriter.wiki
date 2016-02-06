@@ -4,6 +4,10 @@
 
 ----
 
+![Ghostwriter UI](https://i.imgur.com/gLWjKuo.png)
+
+----
+
 ##Saving and Loading (importing from and exporting to file)##
 
 ###Save Book###
@@ -38,6 +42,16 @@ Transfers the book to and from the internal clipboard. The clipboard is preserve
 ### A & B ###
 These are used to select a range of pages. If you want to select pages 4, 5, and 6, you'd go to page 4, hit 'A', then go to page 6 and hit 'B'.
 
-### Cut/Copy/Paste This Page/These Pages###
+### Cut/Copy/Paste Pages ###
+If no selection has been made with the A and B buttons, these will only affect the current page. If a valid range of pages has been selected, these will cut or copy them. I believe paste will insert the cut/copied pages after the current page, but I'm not 100% sure.
+
+### Remove Page ###
+Deletes the current page.
+
 ----
 
+### Insert Blank Page ###
+Inserts a blank page. Shifts any subsequent pages one to the right.
+
+### Remove Top Space ###
+Removes whitespace from the start of the page.
