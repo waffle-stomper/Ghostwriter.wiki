@@ -1,4 +1,4 @@
-#User Interface
+#User Interface#
 
     This page was last updated on 2016-02-07 for Ghostwriter 1.8.0-1.7.3
 
