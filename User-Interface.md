@@ -1,57 +1,55 @@
-#User Interface#
+#User Interface
 
-    This page was last updated on 2016-02-07 for Ghostwriter 1.8.0-1.7.3
-
-----
-
-![Ghostwriter UI](https://i.imgur.com/gLWjKuo.png)
+    This page was last updated on 2021-02-27 for Ghostwriter 2.2.5 (Minecraft 1.16.1)
 
 ----
 
-##Saving and Loading (importing from and exporting to file)##
 
-###Save Book###
-Saves a copy of the book to your mods/Ghostwriter/SavedBooks directory.
+![Ghostwriter Edit Book UI](https://raw.githubusercontent.com/waffle-stomper/Ghostwriter/master/.github/WIKI/images/editbook_1.16.1-2.2.7.png)
 
-###Load Book###
-Displays a file selection GUI for you to select and load a book from a file. Once the book is loaded, you'll need to press the 'Paste Book' button to put the loaded text into your open book.
+----
 
-###AutoReload Book###
-Functions the same as Load Book, except that the book text is automatically pasted in, and the source file is watched for changes. As soon as the file changes, the updated text will be pasted into the open book in Minecraft. This means you can edit a book in a text editor like Notepad++ and instantly see how your changes affect the book in Minecraft just by hitting save in your text editor.
+## Saving and Loading (importing from and exporting to file)
 
-###Add signature pages###
+### File Browser 
+Opens the file browser for saving & loading books
+
+### Disable AutoReload
+Stops watching a book that you're modifying in an external editor
+
+###Add signature pages
 Loads the book from mods/Ghostwriter/Signatures/default.ghb and adds it to the end of the book.
 
 ----
 
-## View As Signed / View As Unsigned ##
-Toggles between the two book rendering algorithms. Signed books display differently from unsigned books, so you can see how your book will render in both states. The red text underneath the book indicates which algorithm is being used.
+## Preview Signed Book
+Shows an approximation of the book after it has been signed. Since Minecraft uses different code to render signed and unsigned books, they can appear differently. This preview can't show all possible changes, (since some are applied by a multiplayer server when you sign a book), it will give you a rough idea of the look of the finished book.
 
 ----
 
-## Formatting Buttons ##
-The buttons at the bottom of the screen insert the appropriate formatting character. 
+## Formatting Buttons
+The buttons at the bottom of the screen insert the appropriate formatting character, either in the page, or the title.
 
 ----
 
-## Cut, Copy, & Paste ##
+## Cut, Copy, & Paste
 
-### Copy Book and Paste Book###
+### Copy Book and Paste Book
 Transfers the book to and from the internal clipboard. The clipboard is preserved as long as Minecraft is running, so you can copy a book, close it, then open another and paste the text into it.
 
-### A & B ###
+### A & B
 These are used to select a range of pages. If you want to select pages 4, 5, and 6, you'd go to page 4, hit 'A', then go to page 6 and hit 'B'.
 
-### Cut/Copy/Paste Pages ###
+### Cut/Copy/Paste Pages
 If no selection has been made with the A and B buttons, these will only affect the current page. If a valid range of pages has been selected, these will cut or copy them. I believe paste will insert the cut/copied pages after the current page, but I'm not 100% sure.
 
-### Remove Page ###
+### Remove Page
 Deletes the current page.
 
 ----
 
-### Insert Blank Page ###
+### Insert Blank Page
 Inserts a blank page. Shifts any subsequent pages one to the right.
 
-### Remove Top Space ###
+### Remove Top Space
 Removes whitespace from the start of the page.
